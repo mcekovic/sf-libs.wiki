@@ -1,6 +1,6 @@
 ### Strange Forest Libraries
 
-Strange Forrest Libraries is set of small libraries:
+Strange Forrest Libraries is set of small useful Java libraries:
 * SF Utils - Set of utilities for caching, concurrency, pooling...
 * SF DB - Connection pool, database gateway with declarative API and SQL templates.
 * SF Aspects - Transactions, exception handling, tracing and retries aspects.
