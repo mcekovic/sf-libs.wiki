@@ -2,7 +2,7 @@
 
 Strange Forrest Libraries is set of small useful Java libraries:
 * SF Utils - Set of utilities for caching, concurrency, pooling, XML DOM decorator...
-* SF DB - Connection pool, database gateway with declarative API and SQL templates.
+* SF DB - Connection pool, transactions, database gateway with declarative API and SQL templates.
 * SF Aspects - Transactions, exception handling, tracing and retries aspects.
 
 [![Build Status](https://travis-ci.org/mcekovic/sf-libs.svg?branch=master)](https://travis-ci.org/mcekovic/sf-libs)
